@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">OpenReel</string>
+    <string name="app_tagline">Open-Source AI Video Studio</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_exports">Exports</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_new_reel">New Reel</string>
+    <string name="action_generate_reel">Generate Reel</string>
+    <string name="action_export_video">Export MP4</string>
+    <string name="action_save_gallery">Save to Gallery</string>
+    <string name="action_share_video">Share MP4</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_import_code">Import Code File</string>
+    <string name="action_pick_assets">Add Reference Assets</string>
+    <string name="license_badge">MIT Open Source</string>
+    <string name="cd_studio_hero">OpenReel Dark Cinema Studio banner</string>
+    <string name="cd_play_pause">Toggle timeline playback</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_export">Open video export options</string>
+    <string name="cd_reference_asset">Reference asset thumbnail</string>
+</resources>

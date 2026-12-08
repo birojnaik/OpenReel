@@ -1,0 +1,6 @@
+{
+  "name": "OpenReel",
+  "description": "Free open-source (MIT) AI video creation studio with multimodal text/code/asset inputs, multi-track timeline editor, real-time render progress, on-device MP4 export, Retrofit API integration, and Room caching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
